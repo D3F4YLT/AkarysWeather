@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Контакты — AkarysWeather</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <img src="images/logo.png.png" alt="AkarysWeather" class="logo">
+        <span>AkarysWeather</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="favorites.html">Избранное</a>
+        <a href="profile.html">Профиль</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="wrap main">
+    <h1>Контакты</h1>
+    <form id="contactForm" class="contact-form">
+      <input id="contactName" placeholder="Ваше имя" required>
+      <input id="contactEmail" placeholder="Ваш e-mail" type="email" required>
+      <textarea id="contactMessage" placeholder="Сообщение" required></textarea>
+      <button type="submit">Отправить</button>
+    </form>
+    <div id="contactSaved" class="status"></div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 AkarysWeather — Все права защищены</p>
+    <div class="socials">
+      <a href="https://www.instagram.com" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://wa.me/77000000000" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/storage.js" type="module"></script>
+  <script src="js/contacts.js" type="module"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

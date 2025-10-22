@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Избранное — AkarysWeather</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <img src="images/logo.png.png" alt="AkarysWeather" class="logo">
+        <span>AkarysWeather</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="favorites.html">Избранное</a>
+        <a href="profile.html">Профиль</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="wrap main">
+    <h1>Избранные города</h1>
+    <div class="controls">
+      <button id="refreshFavs">Обновить</button>
+    </div>
+    <div id="favStatus" class="status"></div>
+    <div id="favoritesList" class="grid"></div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 AkarysWeather — Все права защищены</p>
+    <div class="socials">
+      <a href="https://www.instagram.com" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://wa.me/77000000000" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/storage.js" type="module"></script>
+  <script src="js/favorites.js" type="module"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
